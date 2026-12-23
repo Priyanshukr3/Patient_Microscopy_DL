@@ -1,0 +1,2 @@
+day,model,fold,IRR,PRR,Patient_Acc_Mean,Patient_Acc_Maj,Patient_Macro_F1,Patient_AUC,ECE,params_m,train_sec_per_epoch,infer_ms_per_patient,peak_vram_gb
+1,TinySmokeCNN_DryRun,0,0.6834,0.6875,0.6875,0.6875,0.4074,0.8182,0.193,0.0052,62.94,1017.15,0.0
